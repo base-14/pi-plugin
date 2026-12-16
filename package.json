@@ -5,7 +5,7 @@
   "main": "scout.ts",
   "type": "module",
   "author": "base14",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "keywords": [
     "base14",
     "scout",
